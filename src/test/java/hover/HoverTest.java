@@ -22,7 +22,7 @@ public class HoverTest extends BaseTest {
         var hover=details.addToCart();
         hover.hoverOverCart();
         String text = hover.getText();
-        assertEquals(text,"VIEW CART");
+        assertEquals(text,"VIEW CART", "Hovering failed");
 
     }
 }
